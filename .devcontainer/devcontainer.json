@@ -1,0 +1,26 @@
+{
+  "name": "SWENG LAB: Open-Source Ecosystems, Licensing & Intellectual Property",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "pomdtr.excalidraw-editor",
+        "eamodio.gitlens",
+        "usernamehw.errorlens",
+        "github.copilot",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ],
+      "settings": {
+        "excalidraw.autoSave": true,
+        "editor.formatOnSave": true,
+        "editor.tabSize": 2
+      }
+    }
+  },
+  "remoteUser": "vscode",
+  "postCreateCommand": "npm install 2>/dev/null || true"
+}
