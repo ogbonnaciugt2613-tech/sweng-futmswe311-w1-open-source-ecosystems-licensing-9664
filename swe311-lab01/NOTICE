@@ -1,0 +1,9 @@
+SWE311 Lab 01: License Compliance Audit
+Copyright 2026 Ogbonna Chimobi Igwe | 2024/1/95833sw
+
+This project was created for the SWE311 Open Source Software course.
+It is licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+This project depends on third-party packages (express, lodash, mysql2 and
+their transitive dependencies). Each is licensed under its own terms, which
+are included in the node_modules directory.
